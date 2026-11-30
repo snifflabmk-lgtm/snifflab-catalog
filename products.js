@@ -521,7 +521,7 @@ window.products = [
     categorySlug: "dizajnerski",
     gender: "Машки",
     badges: ["top"],
-    prices: { 3: 450, 5: 650, 10: 950, 20: 1800 },
+    prices: { 3: 450, 5: 650, 10: 950, 20: null },
     seasons: ["Есен", "Зима"],
     notes: [
       "Ванила",
