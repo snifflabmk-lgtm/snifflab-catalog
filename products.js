@@ -653,6 +653,30 @@ window.products = [
       "Формални настани"
     ]
   },
+  {
+    id: "azzaro-the-most-wanted-parfum",
+    name: "Azzaro The Most Wanted Parfum",
+    stockName: "Azzaro - The Most Wanted Parfum",
+    brand: "Azzaro",
+    image: "azzaro-the-most-wanted-parfum.png",
+    category: "Дизајнерски",
+    categorySlug: "dizajnerski",
+    gender: "Машки",
+    badges: ["new"],
+    prices: { 3: 350, 5: 550, 10: 900, 20: 1750 },
+    seasons: ["Есен", "Зима"],
+    notes: [
+      "Ѓумбир",
+      "Дрвенести ноти",
+      "Бурбон ванила"
+    ],
+    occasions: [
+      "Вечерни излегувања",
+      "Романтичен состанок",
+      "Забава",
+      "Специјални пригоди"
+    ]
+  },
   
   {
     id: "bujairami-dubai-crush",
@@ -953,7 +977,34 @@ window.products = [
       "Излегувања"
     ]
   },
-
+{
+    id: "essential-parfums-bois-imperial",
+    name: "Essential Parfums Bois Impérial",
+    stockName: "Essential Parfums - Bois Impérial",
+    brand: "Essential Parfums",
+    image: "essential-parfums-bois-imperial.png",
+    category: "Ниш",
+    categorySlug: "niche",
+    gender: "Унисекс",
+    badges: ["new"],
+    prices: { 3: 450, 5: 700, 10: 1100, 20: 2100 },
+    seasons: ["Пролет", "Лето", "Есен", "Зима"],
+    notes: [
+      "Тајландски босилек",
+      "Тимут бибер",
+      "Ветивер",
+      "Georgywood",
+      "Akigalawood",
+      "Пачули",
+      "Ambrofix"
+    ],
+    occasions: [
+      "Секојдневно",
+      "Канцеларија",
+      "Деловни состаноци",
+      "Вечерни излегувања"
+    ]
+  },
   {
     "id": "fragrance-world-barakkat-satin-oud",
     "name": "Fragrance World Barakkat Satin Oud",
