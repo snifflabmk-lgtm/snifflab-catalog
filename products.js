@@ -2358,6 +2358,37 @@ window.products = [
       "Специјални пригоди"
     ]
   },
+    {
+    id: "parfums-de-marly-layton",
+    name: "Parfums de Marly Layton",
+    stockName: "Parfums de Marly - Layton",
+    brand: "Parfums de Marly",
+    image: "parfums-de-marly-layton.png",
+    category: "Ниш",
+    categorySlug: "nish",
+    gender: "Машки",
+    badges: ["new"],
+    prices: { 3: 650, 5: 1050, 10: 1850, 20: 3550 },
+    seasons: ["Есен", "Зима"],
+    notes: [
+      "Јаболко",
+      "Бергамот",
+      "Кардамон",
+      "Лаванда",
+      "Виолетка",
+      "Гераниум",
+      "Пачули",
+      "Ванила",
+      "Гвајаково дрво",
+      "Пралина"
+    ],
+    occasions: [
+      "Вечерни излегувања",
+      "Романтичен состанок",
+      "Свечени настани",
+      "Специјални пригоди"
+    ]
+  },
   {
   id: "paris-corner-rifaaqat",
   name: "Paris Corner Rifaaqat",
