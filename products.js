@@ -1194,7 +1194,28 @@ window.products = [
       "Патувања"
     ]
   },
-
+  {
+    id: "goldfield-banks-pacific-rock-swell",
+    name: "Goldfield & Banks Pacific Rock Swell",
+    stockName: "Goldfield & Banks - Pacific Rock Swell",
+    brand: "Goldfield & Banks",
+    image: "goldfield-banks-pacific-rock-swell.png",
+    category: "Ниш",
+    categorySlug: "nish",
+    gender: "Унисекс",
+    badges: ["new"],
+    prices: { 3: 650, 5: 1000, 10: 1800, 20: 3500 },
+    seasons: ["Пролет", "Лето"],
+    notes: [
+      "Бергамот",
+      "Кардамон",
+      "Мускатна жалфија",
+      "Морски алги",
+      "Пачули",
+      "Австралиско сандалово дрво"
+    ],
+    occasions: ["Секојдневно носење", "Одмор", "Летни излегувања"]
+  },
   {
     id: "gucci-guilty-elixir",
     name: "Gucci Guilty Elixir",
