@@ -3141,6 +3141,25 @@ window.products = [
     ]
   },
   {
+  id: "xerjoff-erba-pura",
+  name: "Erba Pura",
+  stockName: "Xerjoff - Erba Pura",
+  brand: "Xerjoff",
+  image: "xerjoff-erba-pura.png",
+  category: "Ниш",
+  categoryKey: "nish",
+  gender: "Унисекс",
+  prices: {
+    3: 550,
+    5: 850,
+    10: 1600,
+    20: 3100
+  },
+  badges: ["new"],
+  notes: ["Цитруси", "Овошје", "Бел мошус", "Ванила", "Амбер"],
+  occasions: ["Секојдневно", "Вечерно", "Специјални пригоди"]
+},
+  {
     id: "xerjoff-naxos",
     name: "Xerjoff Naxos",
     stockName: "Xerjoff - Naxos",
