@@ -3140,25 +3140,34 @@ window.products = [
       "Специјални пригоди"
     ]
   },
-  {
-  id: "xerjoff-erba-pura",
-  name: "Erba Pura",
-  stockName: "Xerjoff - Erba Pura",
-  brand: "Xerjoff",
-  image: "xerjoff-erba-pura.png",
-  category: "Ниш",
-  categoryKey: "nish",
-  gender: "Унисекс",
-  prices: {
-    3: 550,
-    5: 850,
-    10: 1600,
-    20: 3100
+ {
+    id: "xerjoff-erba-pura",
+    name: "Xerjoff Erba Pura",
+    stockName: "Xerjoff - Erba Pura",
+    brand: "Xerjoff",
+    image: "xerjoff-erba-pura.png",
+    category: "Ниш",
+    categorySlug: "nish",
+    gender: "Унисекс",
+    badges: ["new"],
+    prices: { 3: 550, 5: 850, 10: 1600, 20: 3100 },
+    seasons: ["Пролет", "Лето", "Есен", "Зима"],
+    notes: [
+      "Сицилијански портокал",
+      "Бергамот",
+      "Лимон",
+      "Овошни ноти",
+      "Бел мошус",
+      "Ванила",
+      "Амбер"
+    ],
+    occasions: [
+      "Секојдневно носење",
+      "Вечерни излегувања",
+      "Романтичен состанок",
+      "Специјални пригоди"
+    ]
   },
-  badges: ["new"],
-  notes: ["Цитруси", "Овошје", "Бел мошус", "Ванила", "Амбер"],
-  occasions: ["Секојдневно", "Вечерно", "Специјални пригоди"]
-},
   {
     id: "xerjoff-naxos",
     name: "Xerjoff Naxos",
