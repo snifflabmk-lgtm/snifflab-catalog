@@ -488,7 +488,7 @@ window.products = [
     category: "Дизајнерски",
     categorySlug: "dizajnerski",
     gender: "Машки",
-    badges: ["new"],
+    badges: [],
     prices: { 3: 350, 5: 550, 10: 1000, 20: 1950 },
     seasons: ["Пролет", "Лето", "Есен"],
     notes: [
@@ -713,7 +713,7 @@ window.products = [
     category: "Ниш",
     categorySlug: "nish",
     gender: "Унисекс",
-    badges: ["new"],
+    badges: ["top"],
     prices: { 3: 250, 5: 350, 10: 600, 20: 1100 },
     seasons: ["Есен", "Зима"],
     notes: [
@@ -803,7 +803,7 @@ window.products = [
   category: "Дизајнерски",
   categorySlug: "dizajnerski",
   gender: "Машки",
-  badges: ["new"],
+  badges: [],
   prices: { 3: 250, 5: 400, 10: 650, 20: 1200 },
   seasons: ["Пролет", "Лето", "Есен"],
   notes: [
@@ -891,7 +891,7 @@ window.products = [
   category: "Дизајнерски",
   categorySlug: "dizajnerski",
   gender: "Женски",
-  badges: ["new"],
+  badges: [],
   prices: { 3: 300, 5: 450, 10: 850, 20: null },
   seasons: ["Пролет", "Есен", "Зима"],
   notes: [
@@ -1012,7 +1012,7 @@ window.products = [
     category: "Ниш",
     categorySlug: "niche",
     gender: "Унисекс",
-    badges: ["new"],
+    badges: ["bestseller"],
     prices: { 3: 450, 5: 700, 10: 1100, 20: 2100 },
     seasons: ["Пролет", "Лето", "Есен", "Зима"],
     notes: [
@@ -1327,7 +1327,7 @@ window.products = [
   category: "Дизајнерски",
   categorySlug: "dizajnerski",
   gender: "Женски",
-  badges: ["new"],
+  badges: [],
   prices: { 3: 350, 5: 550, 10: 1000, 20: 1950 },
   seasons: ["Пролет", "Лето"],
   notes: [
@@ -1618,7 +1618,7 @@ window.products = [
     category: "Арапски",
     categorySlug: "arapski",
     gender: "Унисекс",
-    badges: ["new"],
+    badges: [],
     prices: { 3: 250, 5: 400, 10: 650, 20: 1200 },
     seasons: ["Есен", "Зима"],
     notes: [
@@ -2143,7 +2143,7 @@ window.products = [
     category: "Арапски",
     categorySlug: "arapski",
     gender: "Машки",
-    badges: ["new"],
+    badges: ["top"],
     prices: { 3: 300, 5: 450, 10: 700, 20: 1300 },
     seasons: ["Пролет", "Есен", "Зима"],
     notes: [
@@ -2414,7 +2414,7 @@ window.products = [
     category: "Ниш",
     categorySlug: "nish",
     gender: "Машки",
-    badges: ["new"],
+    badges: ["bestseller"],
     prices: { 3: 650, 5: 1050, 10: 1850, 20: 3550 },
     seasons: ["Есен", "Зима"],
     notes: [
@@ -2445,7 +2445,7 @@ window.products = [
   category: "Арапски",
   categorySlug: "arapski",
   gender: "Унисекс",
-  badges: ["new"],
+  badges: ["top"],
   prices: { 3: 150, 5: 200, 10: 350, 20: 600 },
   seasons: ["Есен", "Зима"],
   notes: [
@@ -2503,7 +2503,7 @@ window.products = [
   category: "Дизајнерски",
   categorySlug: "dizajnerski",
   gender: "Женски",
-  badges: ["new"],
+  badges: [],
   prices: {
     3: 200,
     5: 300,
@@ -2522,7 +2522,7 @@ window.products = [
   category: "Дизајнерски",
   categorySlug: "dizajnerski",
   gender: "Женски",
-  badges: ["new"],
+  badges: [],
   prices: { 3: 200, 5: 300, 10: 550, 20: null },
   seasons: ["Пролет", "Лето"],
   notes: [
@@ -2653,7 +2653,7 @@ window.products = [
   category: "Арапски",
   categorySlug: "arapski",
   gender: "Машки",
-  badges: ["new"],
+  badges: ["top"],
   prices: {
     3: 200,
     5: 300,
@@ -2698,7 +2698,7 @@ window.products = [
   category: "Арапски",
   categorySlug: "arapski",
   gender: "Машки",
-  badges: ["new"],
+  badges: ["top"],
   prices: { 3: 250, 5: 400, 10: 650, 20: 1200 },
   seasons: ["Есен", "Зима"],
   notes: [
@@ -2727,7 +2727,7 @@ window.products = [
   category: "Арапски",
   categorySlug: "arapski",
   gender: "Машки",
-  badges: ["new"],
+  badges: [],
   prices: { 3: 250, 5: 400, 10: 650, 20: 1200 },
   seasons: ["Есен", "Зима"],
   notes: [
@@ -2823,7 +2823,7 @@ window.products = [
     category: "Арапски",
     categorySlug: "arapski",
     gender: "Унисекс",
-    badges: ["new"],
+    badges: ["top"],
     prices: { 3: 200, 5: 300, 10: 450, 20: 800 },
     seasons: ["Есен", "Зима"],
     notes: [
@@ -2891,7 +2891,7 @@ window.products = [
   category: "Дизајнерски",
   categorySlug: "dizajnerski",
   gender: "Женски",
-  badges: ["new"],
+  badges: [],
   prices: { 3: 200, 5: 300, 10: 550, 20: 1050 },
   seasons: ["Пролет", "Есен", "Зима"],
   notes: [
@@ -3149,7 +3149,7 @@ window.products = [
     category: "Ниш",
     categorySlug: "nish",
     gender: "Унисекс",
-    badges: ["new"],
+    badges: [],
     prices: { 3: 550, 5: 850, 10: 1550, 20: 2950 },
     seasons: ["Пролет", "Лето", "Есен", "Зима"],
     notes: [
@@ -3269,7 +3269,7 @@ window.products = [
   category: "Арапски",
   categorySlug: "arapski",
   gender: "Женски",
-  badges: ["new"],
+  badges: [],
   prices: { 3: 150, 5: 250, 10: 400, 20: 750 },
   seasons: ["Пролет", "Лето", "Есен"],
   notes: [
