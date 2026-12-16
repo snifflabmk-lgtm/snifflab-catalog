@@ -173,6 +173,32 @@ window.products = [
       "Smart casual"
     ]
   },
+    {
+    id: "arabiyat-prestige-mahd-al-dhahab-extrait",
+    name: "Arabiyat Prestige Mahd Al Dhahab Extrait",
+    stockName: "Arabiyat Prestige - Mahd Al Dhahab Extrait",
+    brand: "Arabiyat Prestige",
+    image: "mahd-al-dhahab.png",
+    category: "Арапски",
+    categorySlug: "arapski",
+    gender: "Унисекс",
+    badges: ["new"],
+    prices: { 3: 400, 5: 600, 10: 1100, 20: null },
+    seasons: ["Есен", "Зима"],
+    notes: [
+      "Црвено овошје",
+      "Бергамот",
+      "Ѓумбир",
+      "Ванила",
+      "Сандалово дрво",
+      "Амбер"
+    ],
+    occasions: [
+      "Вечерни излегувања",
+      "Романтичен состанок",
+      "Специјални пригоди"
+    ]
+  },
 
   {
     id: "arabiyat-prestige-marwa",
